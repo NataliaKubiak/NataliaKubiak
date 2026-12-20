@@ -1,5 +1,5 @@
 ### Hi there 👋 I'm Natalie!
 
-- 🔭 I’m Java Backend Developer
+- 🔭 I’m Software Developer
 - 📫 How to reach me: nataliia.kubiak@gmail.com
 
